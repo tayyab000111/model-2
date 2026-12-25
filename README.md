@@ -114,3 +114,10 @@ npm run build    # writes the website to ../site (upload all its files to the re
 Retrain the prediction models on plant data: see `docs/MODELS.md` in `source-code.zip`.
 
 Tayyab Sohail · Belle Craft Glass · R&D
+
+## Version 7.1 (25 Dec 2026)
+- Highlight button restored to the seconds display with + and − (crash fixed).
+- Orange tab dots appear only after a real change and clear when the tab is opened.
+- B · Temperature viscosity tool reaches ±1.00 log η (for example 1.97 → 2.97) inside equipment limits; the forehearth cooling damper is used as a second lever.
+- All charts use the same fast, smooth entry and update transition.
+- Engineering Review & Optimization: export all reviews as PDF, CSV or Excel.
